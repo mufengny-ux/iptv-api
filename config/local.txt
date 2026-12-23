@@ -3,5 +3,4 @@
 # 支持设置白名单：接口后添加$!
 # The local source list, one line per source, format: channel name, interface address
 # Support setting whitelist: add $! after the interface
-# If there are multiple local source files, you can create a local directory under the config directory for storage, supporting txt/m3u file formats
-美国中文电视,https://jpts.sinovision.net/livestream.m3u8$!
+# If there are multiple local source files, you can create a local directory under the config directory for storage, supporting txt/m3u file format
