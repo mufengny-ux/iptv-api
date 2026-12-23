@@ -1,22 +1,22 @@
 央视频道,#genre#
-CCTV1|CCTV-1|CCTV1综合
-CCTV2|CCTV-2|CCTV2财经
-CCTV3|CCTV-3|CCTV3综艺
-CCTV4|CCTV-4|CCTV4中文国际|CCTV4美洲
-CCTV5|CCTV-5|CCTV5体育
-CCTV5+|CCTV-5+|CCTV5+体育赛事
-CCTV6|CCTV-6|CCTV6电影
-CCTV7|CCTV-7|CCTV7国防军事
-CCTV8|CCTV-8|CCTV8电视剧
-CCTV9|CCTV-9|CCTV9纪录
-CCTV10|CCTV-10|CCTV10科教
-CCTV11|CCTV-11|CCTV11戏曲
-CCTV12|CCTV-12|CCTV12社会与法
-CCTV13|CCTV-13|CCTV13新闻
-CCTV14|CCTV-14|CCTV14少儿
-CCTV15|CCTV-15|CCTV15音乐
-CCTV16|CCTV-16|CCTV16奥林匹克
-CCTV17|CCTV-17|CCTV17农业农村
+CCTV-1
+CCTV-2
+CCTV-3
+CCTV-4
+CCTV-5
+CCTV-5+
+CCTV-6
+CCTV-7
+CCTV-8
+CCTV-9
+CCTV-10
+CCTV-11
+CCTV-12
+CCTV-13
+CCTV-14
+CCTV-15
+CCTV-16
+CCTV-17
 
 卫视频道,#genre#
 湖南卫视
@@ -28,7 +28,7 @@ CCTV17|CCTV-17|CCTV17农业农村
 深圳卫视
 山东卫视
 安徽卫视
-东南卫视|福建东南卫视
+东南卫视
 海峡卫视
 黑龙江卫视
 辽宁卫视
@@ -41,36 +41,42 @@ CCTV17|CCTV-17|CCTV17农业农村
 江西卫视
 
 福建福州频道,#genre#
-福州新闻综合|福州一套|FZTV1
-福州影视|福州二套|FZTV2
-福州生活|福州三套|FZTV3
-福州少儿|福州四套|FZTV4
-福建综合|福建新闻|福建电视剧|福建经济|福建公共|福建体育|福建少儿
+福州新闻综合
+福州影视
+福州生活
+福州少儿
+福建综合
+福建新闻
+福建电视剧
+福建经济
+福建公共
+福建体育
+福建少儿
 
 港澳台频道,#genre#
-翡翠台|TVB翡翠台|翡翠台(粵)|Jade
-明珠台|TVB明珠台|明珠台(英)|Pearl
-无线新闻台|無綫新聞台|TVB News
-VIUTV|ViuTV
-凤凰卫视中文台|鳳凰衛視中文台|凤凰中文|Phoenix Chinese
-凤凰卫视资讯台|鳳凰衛視資訊台|凤凰资讯|Phoenix InfoNews
-凤凰卫视香港台|鳳凰衛視香港台|凤凰香港
-东森新闻|東森新聞|EBC News
-东森综合|東森綜合|EBC Variety
-中天新闻|中天新聞|CTi News
-TVBS新闻|TVBS新聞|TVBS News
-TVBS欢乐台|TVBS歡樂台
-民视|民視|FTV|民视新闻|民視新聞
-台视|台視|TTV
-中视|中視|CTV
-华视|華視|CTS
-三立新闻|三立新聞|SET News
-年代新闻|年代新聞|Era News
+翡翠台
+明珠台
+无线新闻台
+VIUTV
+凤凰卫视中文台
+凤凰卫视资讯台
+凤凰卫视香港台
+东森新闻
+东森综合
+中天新闻
+TVBS新闻
+TVBS欢乐台
+民视
+台视
+中视
+华视
+三立新闻
+年代新闻
 
 美国中文台,#genre#
-新唐人|NTD|NTDTV|新唐人美东台|新唐人亞太台
-大爱电视|大愛電視|Da Ai|大爱一台|大愛一台
-好消息|GOOD TV|好消息1台|好消息2台
-美国中文电视|美國中文電視|Sinovision
-天下卫视|天下衛視|Sky Link TV
-世界电视|世界電視|World TV
+新唐人
+大爱电视
+好消息
+美国中文电视
+天下卫视
+世界电视
