@@ -2796,3 +2796,20 @@ Z频道,zchannel,z频道
 ＷＯＷＯＷシネマ,ｗｏｗｏｗシネマ
 ＷＯＷＯＷプライム,ｗｏｗｏｗプライム
 ＷＯＷＯＷライブ,ｗｏｗｏｗライブ
+TVBS-Asia,TVBS-Asia (1080p)
+TVBS-Asia,TVBS-Asia
+TVBS新闻台,TVBS News [Geo-blocked]
+TVBS新闻台,TVBS News
+金砖国家电视台中文频道,TV BRICS Chinese (1080p)
+金砖国家电视台中文频道,TV BRICS Chinese
+美国之音中文卫视,VoA TV China (1080p)
+美国之音中文卫视,VoA TV China
+CGTN,CGTN
+东方卫视,Dragon TV
+东方卫视,Dragon TV (1080p)
+东方卫视,Dragon TV (720p)
+广东体育,Guangdong Sports
+广东体育,Guangdong Sports (1080p)
+广东体育,Guangdong Sports (720p)
+星河频道,Celestial Classic Movies
+星河频道,Xinghe TV Plus
