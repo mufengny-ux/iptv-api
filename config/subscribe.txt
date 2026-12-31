@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://iptv-org.github.io/iptv/languages/zho.m3u
 
 https://gcore.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u
-https://gcore.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv6/result.m3u
+
 
 
 [WHITELIST]
